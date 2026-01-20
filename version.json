@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.0.0",
-  "download_url": "https://github.com/heami/Jatsmation/releases/download/v1.0.0/Jatsmation-1.0.0.exe",
-  "update_notes": "- 전체적인 업데이트..."
+  "latest_version": "1.0.1",
+  "download_url": "https://github.com/heami/Jatsmation/releases/download/v1.0.1/Jatsmation-1.0.1.exe",
+  "update_notes": "- fig, table p태그 날리는 거 수정..."
 }
