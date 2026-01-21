@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.0.1",
-  "download_url": "https://github.com/heami/Jatsmation/releases/download/v1.0.1/Jatsmation-1.0.1.exe",
-  "update_notes": "- fig, table p태그 날리는 거 수정..."
+  "latest_version": "1.0.2",
+  "download_url": "https://github.com/heami/Jatsmation/releases/download/v1.0.2/Jatsmation-1.0.2.exe",
+  "update_notes": "- 속성값 추가 또는 삭제\n- equally 저자연결 수정\n- 본문 하위 섹션 이동\n- 본문 인용 태깅 수정\n- book 태깅 오류 수정"
 }
